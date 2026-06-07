@@ -1,6 +1,6 @@
 /target
 **/*.rs.bk
-Cargo.lock
 test-ledger/
 *.so
 keys/
+node_modules/
